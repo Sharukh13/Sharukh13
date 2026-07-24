@@ -41,7 +41,7 @@
 <tr>
 <td width="55%" valign="top">
 
-### `SHARUKH@AI-LAB`
+### `SHARUKH`
 
 ```yaml
 name: Sharukh Sameer
