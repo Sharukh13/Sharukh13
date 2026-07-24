@@ -1,29 +1,27 @@
 <div align="center">
 
-# ⚡ SHARUKH SAMEER
+# SHARUKH SAMEER
 
-### AI & Data Science · Applied AI · Python · Intelligent Systems
+### `AI / DATA / AUTOMATION / ENGINEERING`
 
-**Building AI systems that move beyond notebooks and solve real-world problems.**
+Building intelligent software with **Python, Machine Learning, Local AI & Automation.**
 
-[![GitHub](https://img.shields.io/badge/GitHub-Sharukh13-181717?style=for-the-badge&logo=github)](https://github.com/Sharukh13)
-[![Email](https://img.shields.io/badge/Email-Let's%20Talk-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sharukhsameer376@gmail.com)
+[![GitHub](https://img.shields.io/badge/GITHUB-SHARUKH13-111827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Sharukh13)
+[![Email](https://img.shields.io/badge/EMAIL-CONNECT-0891B2?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sharukhsameer376@gmail.com)
 
 </div>
 
 ---
 
-## ⚡ SYSTEM PROFILE
+## `01 / PROFILE`
 
-```yaml
-name: Sharukh Sameer
-role: AI & Data Science Student
+```text
+SHARUKH@AI-LAB
 
-focus:
-  - Applied Artificial Intelligence
-  - Machine Learning
-  - AI Automation
-  - Computer Vision
-  - Full-Stack AI Applications
-
-mission: Build intelligent products people can actually use.
+ROLE        AI & Data Science Undergraduate
+DOMAIN      Applied Artificial Intelligence
+FOCUS       Intelligent Systems + Automation
+LANGUAGE    Python
+BUILDING    Local-first AI Systems
+LOCATION    India
+STATUS      Learning · Building · Shipping
