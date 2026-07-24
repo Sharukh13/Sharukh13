@@ -27,70 +27,108 @@
 <img src="https://img.shields.io/badge/LOCAL_AI-C1121F?style=flat-square">
 <img src="https://img.shields.io/badge/AUTOMATION-780000?style=flat-square">
 
+<br><br>
+
+### `BUILDING INTELLIGENCE BEYOND THE PROMPT`
+
 </div>
 
 <br>
 
 ---
 
-# `01` &nbsp; SYSTEM PROFILE
+# `01` &nbsp; ABOUT
 
-> ### Building intelligent systems that move from **data → reasoning → action**.
+> ### Building intelligent software at the intersection of **AI, data and automation**.
 
 <table>
 <tr>
-<td width="55%" valign="top">
 
-### `SHARUKH`
+<td width="32%" valign="top">
 
-```yaml
-name: Sharukh Sameer
+### 🔴 `PROFILE`
 
-role:
-  AI & Data Science Undergraduate
+## SHARUKH SAMEER
 
-focus:
-  - Applied Artificial Intelligence
-  - Machine Learning
-  - Local AI Systems
-  - Intelligent Automation
+**AI & Data Science Undergraduate**
 
-currently_building:
-  Pilot AI
+Focused on designing and building practical intelligent systems using **Artificial Intelligence, Machine Learning, Local AI and Automation.**
 
-location:
-  India
+**INTERESTS**
 
-status:
-  BUILDING
-```
+`Applied AI`  
+`Machine Learning`  
+`Computer Vision`  
+`AI Automation`
 
-</td>
+**CURRENTLY BUILDING**
 
-<td width="45%" valign="top">
+`PILOT AI`
 
-### `CURRENT DIRECTION`
+**LOCATION**
 
-🔴 **01 — INTELLIGENCE**  
-Machine Learning & Applied AI
-
-🔻 **02 — SYSTEMS**  
-Local LLMs & AI Assistants
-
-◆ **03 — PERCEPTION**  
-Computer Vision
-
-◉ **04 — ACTION**  
-AI Automation
-
-▰ **05 — ENGINEERING**  
-Production-oriented AI Applications
+`INDIA`
 
 <br>
 
-`LEARN` → `BUILD` → `TEST` → `SHIP`
+<img src="https://img.shields.io/badge/STATUS-BUILDING-FF3131?style=flat-square">
 
 </td>
+
+<td width="34%" valign="top">
+
+### ◆ `EXPERIENCE / 01`
+
+## INITZ TECHNOLOGIES
+
+### `AI / ML INTERNSHIP`
+
+Worked in an applied learning environment focused on **Artificial Intelligence, Machine Learning and data-driven development.**
+
+**EXPOSURE**
+
+`Python`  
+`Machine Learning`  
+`Data Analysis`  
+`Artificial Intelligence`
+
+**DIRECTION**
+
+Applying AI concepts through practical development and experimentation.
+
+<br>
+
+<img src="https://img.shields.io/badge/AI_&_ML-E31B23?style=for-the-badge">
+
+</td>
+
+<td width="34%" valign="top">
+
+### ◉ `EXPERIENCE / 02`
+
+## SSM DRILLING
+
+### `TECHNOLOGY / WEB DEVELOPMENT`
+
+Contributed to the development of an **oil & gas recruitment and manpower platform**, working across digital systems, web development and technical SEO.
+
+**WORK**
+
+`React`  
+`Node.js`  
+`MongoDB`  
+`Technical SEO`
+
+**DIRECTION**
+
+Building industry-focused digital systems and recruitment technology.
+
+<br>
+
+<img src="https://img.shields.io/badge/FULL_STACK-C1121F?style=for-the-badge">
+
+</td>
+
 </tr>
 </table>
 
@@ -98,11 +136,11 @@ Production-oriented AI Applications
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/DATA-FF3131?style=for-the-badge">
+<img src="https://img.shields.io/badge/LEARN-FF3131?style=for-the-badge">
 <img src="https://img.shields.io/badge/→-E31B23?style=for-the-badge">
-<img src="https://img.shields.io/badge/INTELLIGENCE-C1121F?style=for-the-badge">
+<img src="https://img.shields.io/badge/BUILD-C1121F?style=for-the-badge">
 <img src="https://img.shields.io/badge/→-A30F1A?style=for-the-badge">
-<img src="https://img.shields.io/badge/ACTION-780000?style=for-the-badge">
+<img src="https://img.shields.io/badge/SHIP-780000?style=for-the-badge">
 
 </div>
 
@@ -140,7 +178,8 @@ Production-oriented AI Applications
 <img src="https://img.shields.io/badge/FLASK-C1121F?style=for-the-badge&logo=flask&logoColor=white">
 <img src="https://img.shields.io/badge/REACT-A30F1A?style=for-the-badge&logo=react&logoColor=white">
 <img src="https://img.shields.io/badge/NODE.JS-18181B?style=for-the-badge&logo=nodedotjs&logoColor=white">
-<img src="https://img.shields.io/badge/DOCKER-27272A?style=for-the-badge&logo=docker&logoColor=white">
+<img src="https://img.shields.io/badge/EXPRESS-27272A?style=for-the-badge&logo=express&logoColor=white">
+<img src="https://img.shields.io/badge/DOCKER-111111?style=for-the-badge&logo=docker&logoColor=white">
 
 <br><br>
 
@@ -169,7 +208,7 @@ Production-oriented AI Applications
 
 ### Local-First Intelligent Assistant
 
-An intelligent desktop assistant combining **local LLM reasoning, voice interaction, vision and real system automation**.
+An intelligent desktop assistant combining **local LLM reasoning, voice interaction, computer vision and real system automation**.
 
 **PIPELINE**
 
@@ -207,13 +246,13 @@ AI-powered stock analysis platform designed to transform **raw market informatio
 
 **BUILT WITH**
 
-`Python` `Flask` `ML`  
-`APIs` `Financial Data`
+`Python` `Flask`  
+`Machine Learning` `APIs`
 
 **ENGINEERING FOCUS**
 
 Data processing • Analysis  
-Financial intelligence • AI insights
+Financial intelligence • AI-assisted insights
 
 <br>
 
@@ -267,12 +306,17 @@ A growing collection of experiments around **machine learning, computer vision, 
 
 **EXPLORING**
 
-`LOCAL AI`  
-`AI AGENTS`  
-`COMPUTER VISION`  
+`LOCAL AI`
+
+`AI AGENTS`
+
+`COMPUTER VISION`
+
 `AUTOMATION`
 
-**STATUS**
+**OBJECTIVE**
+
+Transform AI concepts into working intelligent systems.
 
 <br>
 
@@ -307,12 +351,12 @@ A growing collection of experiments around **machine learning, computer vision, 
 
 ### 🔴 `INTELLIGENCE`
 
-**Applied Artificial Intelligence**
+#### Applied Artificial Intelligence
 
 Machine Learning  
-Model development  
-Data understanding  
-Intelligent applications
+Model Development  
+Data Understanding  
+Intelligent Applications
 
 </td>
 
@@ -320,12 +364,12 @@ Intelligent applications
 
 ### 🔻 `AI SYSTEMS`
 
-**Local-first Intelligence**
+#### Local-First Intelligence
 
 Local LLMs  
 AI Assistants  
-Agentic systems  
-Privacy-focused inference
+Agentic Systems  
+Privacy-focused Inference
 
 </td>
 
@@ -337,12 +381,12 @@ Privacy-focused inference
 
 ### ◆ `PERCEPTION`
 
-**Computer Vision**
+#### Computer Vision
 
-Visual understanding  
-Recognition systems  
-Vision-enabled applications  
-Multimodal interaction
+Visual Understanding  
+Recognition Systems  
+Vision-enabled Applications  
+Multimodal Interaction
 
 </td>
 
@@ -350,12 +394,12 @@ Multimodal interaction
 
 ### ◉ `AUTOMATION`
 
-**Intelligent Action**
+#### Intelligent Action
 
 AI Agents  
-Desktop automation  
-Action routing  
-Intelligent workflows
+Desktop Automation  
+Action Routing  
+Intelligent Workflows
 
 </td>
 
@@ -384,7 +428,7 @@ Intelligent workflows
 
 ### `AI ENGINEERING × SOFTWARE × AUTOMATION`
 
-Building intelligent software designed to move beyond **experiments into real-world systems**.
+Building, experimenting and learning around **real-world intelligent systems**.
 
 <br>
 
