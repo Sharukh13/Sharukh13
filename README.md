@@ -1,17 +1,15 @@
 <div align="center">
 
-# SHARUKH SAMEER
+<img src="./sharukh-banner.png.png" width="100%" alt="Sharukh Sameer | AI & Data Science">
 
-### `AI / DATA / AUTOMATION / ENGINEERING`
+<br>
 
-Building intelligent software with **Python, Machine Learning, Local AI & Automation.**
-
-[![GitHub](https://img.shields.io/badge/GITHUB-SHARUKH13-111827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Sharukh13)
-[![Email](https://img.shields.io/badge/EMAIL-CONNECT-0891B2?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sharukhsameer376@gmail.com)
+[![GitHub](https://img.shields.io/badge/GITHUB-SHARUKH13-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Sharukh13)
+[![Email](https://img.shields.io/badge/EMAIL-CONNECT-C1121F?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sharukhsameer376@gmail.com)
 
 </div>
 
----
+<br>
 
 ## `01 / PROFILE`
 
