@@ -216,13 +216,13 @@ An intelligent desktop assistant combining **local LLM reasoning, voice interact
 
 **BUILT WITH**
 
-`Python` `FastAPI` `Ollama`  
-`Whisper` `Vision` `Automation`
+`Python` `Ollama` `SQLite`  
+`SpeechRecognition` `pyttsx3` `Automation`
 
 **ENGINEERING FOCUS**
 
 Local inference • Desktop control  
-Continuous interaction • Privacy-first AI
+Local reasoning • Optional online speech recognition
 
 <br>
 
@@ -328,6 +328,24 @@ Transform AI concepts into working intelligent systems.
 </table>
 
 <br>
+
+---
+
+## ⚛️ GENESIS QUANTUM WALLET
+
+### Ethereum Testnet Wallet Prototype
+
+Local wallet dashboard for Ethereum account generation, balance queries, transaction preparation and signing, and receipt tracking.
+
+**BUILT WITH**
+
+`Python` `Flask` `Web3.py` `JavaScript`
+
+**NETWORK:** Sepolia testnet
+
+<a href="https://github.com/Sharukh13/genesis-quantum-wallet">
+<img src="https://img.shields.io/badge/OPEN_PROJECT-C1121F?style=for-the-badge&logo=github&logoColor=white" alt="Genesis Quantum Wallet repository">
+</a>
 
 ---
 
